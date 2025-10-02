@@ -1,0 +1,1 @@
+import React from 'react';\nimport { Navigate } from 'react-router-dom';\n\nconst ProtectedRoute = ({ children, user }) => {\n  const token = localStorage.getItem('token');\n  \n  if (!user || !token) {\n    return <Navigate to=\"/login\" replace />;\n  }\n  \n  return children;\n};\n\nexport default ProtectedRoute;\n
