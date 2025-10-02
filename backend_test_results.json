@@ -1,8 +1,8 @@
 {
-  "timestamp": "2025-10-02T05:58:49.673043",
-  "total_tests": 2,
-  "passed_tests": 1,
-  "success_rate": 50.0,
+  "timestamp": "2025-10-02T05:59:21.122208",
+  "total_tests": 15,
+  "passed_tests": 15,
+  "success_rate": 100.0,
   "test_details": [
     {
       "test": "API Health Check",
@@ -11,8 +11,73 @@
     },
     {
       "test": "User Registration",
-      "success": false,
-      "details": "Status: 500, Expected: 200, Response: Internal Server Error"
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Get User Profile",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Create Task",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Get All Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Get Single Task",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Update Task",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Search Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Filter Tasks by Status (Completed)",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Filter Tasks by Priority (High)",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Delete Task",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "Invalid Authentication",
+      "success": true,
+      "details": "Status: 401, Expected: 401"
+    },
+    {
+      "test": "Duplicate Registration",
+      "success": true,
+      "details": "Status: 400, Expected: 400"
+    },
+    {
+      "test": "Invalid Login",
+      "success": true,
+      "details": "Status: 401, Expected: 401"
     }
   ]
 }
