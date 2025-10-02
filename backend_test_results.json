@@ -1,0 +1,18 @@
+{
+  "timestamp": "2025-10-02T05:58:10.070273",
+  "total_tests": 2,
+  "passed_tests": 1,
+  "success_rate": 50.0,
+  "test_details": [
+    {
+      "test": "API Health Check",
+      "success": true,
+      "details": "Status: 200, Expected: 200"
+    },
+    {
+      "test": "User Registration",
+      "success": false,
+      "details": "Status: 500, Expected: 200, Response: Internal Server Error"
+    }
+  ]
+}
